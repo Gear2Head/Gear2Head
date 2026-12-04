@@ -1,11 +1,11 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Gear_Head. Computer engineering student. I build React and Supabase apps." width="100%">
+  <img src="assets/header-light.svg" alt="Gear_Head. Computer engineering student." width="100%">
 </picture>
 </p>
 
-<p>I've been building web apps for about three years, mostly React/Next.js and Supabase. I use AI tools (Claude, Codex, Gemini) heavily and say so. At school I'm learning C and C++ properly. The project repos are private; the apps are live, so click a project to open it.</p>
+<p>I've been building web apps, mostly React/Next.js. I use AI tools (Claude, Codex, Gemini) heavily. At school I'm learning C and C++ properly.</p>
 
 <p>
 <a href="https://ahikut.vercel.app/">
